@@ -3,6 +3,8 @@ import { Header } from '@/components/layout/header';
 import { Hero } from '@/components/sections/hero';
 import { Projects } from '@/components/sections/projects';
 import { Skills } from '@/components/sections/skills';
+import { Experience } from '@/components/sections/experience';
+import { Certifications } from '@/components/sections/certifications';
 import { Footer } from '@/components/layout/footer';
 
 // This is the page component for [lang]
@@ -27,8 +29,10 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
             </div>
           </div>
         </section>
-        <Skills content={content.skills} lang={lang} />
-        <Projects content={content.projects} lang={lang} />
+<Skills content={content.skills} lang={lang} />
+<Experience title={content.experience.title} items={content.experience.items} />
+<Certifications title={content.certifications.title} items={content.certifications.items} />
+<Projects content={content.projects} lang={lang} />
       </main>
       <Footer content={content.footer} />
     </div>

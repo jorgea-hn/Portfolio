@@ -18,6 +18,13 @@ export interface SkillCategory {
   skills: string[];
 }
 
+export interface ExperienceItem {
+  title: string;
+  company: string;
+  period: string;
+  description: string;
+}
+
 export interface Content {
   hero: {
     title: string;
@@ -28,6 +35,14 @@ export interface Content {
   about: {
     title: string;
     description: string;
+  };
+  experience: {
+    title: string;
+    items: ExperienceItem[];
+  };
+  certifications: {
+    title: string;
+    items: { name: string; issuer: string; date: string }[];
   };
   projects: {
     title: string;
@@ -42,6 +57,8 @@ export interface Content {
     projects: string;
     skills: string;
     contact: string;
+    experience: string;
+    certifications: string;
   };
   footer: {
     copyright: string;

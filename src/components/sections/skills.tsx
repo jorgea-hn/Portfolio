@@ -30,8 +30,10 @@ import {
   SiFastapi,
   SiFlask,
   SiDotnet,
+  SiN8N,
+  SiOpenai,
 } from 'react-icons/si';
-import { FaChartBar, FaFileExcel, FaJava } from 'react-icons/fa';
+import { FaChartBar, FaFileExcel, FaJava, FaRobot, FaBolt } from 'react-icons/fa';
 
 interface SkillsProps {
   lang: Lang;
@@ -77,6 +79,11 @@ const skillIcons: Record<string, React.ComponentType<{ className?: string }>> = 
   'SQLite': SiSqlite,
   'MongoDB': SiMongodb,
   'Postman': SiPostman,
+  'n8n': SiN8N,
+  'Power Automate': FaBolt,
+  'OpenAI': SiOpenai,
+  'LangChain': FaRobot,
+  'Prompt Engineering': FaRobot,
 };
 
 const skillColors: Record<string, string> = {
@@ -112,6 +119,11 @@ const skillColors: Record<string, string> = {
   'SQLite': 'text-blue-500',
   'MongoDB': 'text-green-600',
   'Postman': 'text-orange-600',
+  'n8n': 'text-red-600',
+  'Power Automate': 'text-blue-600',
+  'OpenAI': 'text-green-600',
+  'LangChain': 'text-purple-600',
+  'Prompt Engineering': 'text-indigo-600',
 };
 
 export function Skills({ lang, content }: SkillsProps) {

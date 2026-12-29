@@ -17,6 +17,8 @@ interface HeaderProps {
     projects: string;
     skills: string;
     contact: string;
+    experience: string;
+    certifications: string;
   };
 }
 
@@ -28,6 +30,8 @@ export function Header({ lang, content }: HeaderProps) {
     { href: `/${lang}#introduccion`, label: content.home },
     { href: `/${lang}#proyectos`, label: content.projects },
     { href: `/${lang}#skill`, label: content.skills },
+    { href: `/${lang}#experiencia`, label: content.experience },
+    { href: `/${lang}#certificaciones`, label: content.certifications },
     { href: `/${lang}#contacto`, label: content.contact },
   ];
 
